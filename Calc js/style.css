@@ -1,0 +1,65 @@
+body div{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2%;
+    width: 96%;
+    margin: 2%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 2%;
+}
+
+body input{
+    display: flex;
+    width: 100%;
+    padding: 2% 0;
+    font-size: 100px;
+    text-align: right;
+    border-radius: 20px;
+    border: 8px solid rgb(93, 186, 248);
+}
+
+body input:focus{
+    border: 5px solid rgb(35, 139, 209);
+}
+
+body div button{
+    padding: 10% 2%;
+    font-size: 30px;
+    border-radius: 10px;
+    background-color: rgb(25, 32, 51);
+    color: white;
+}
+
+body div button:hover{
+    background-color: rgb(43, 54, 82);
+}
+
+body div button:active{
+    background-color: rgb(94, 108, 148);
+}
+/*
+#barba{
+    position: absolute;
+    padding: 3% 30%;
+    font-size: 30px;
+    border-radius: 10px;
+    background-color: rgb(25, 32, 51);
+    color: white;
+    left: 35.2%;
+    top: 98%;    
+}
+
+#barba:hover{
+    background-color: rgb(43, 54, 82);
+}
+
+#barba:active{
+    background-color: rgb(94, 108, 148);
+}*/

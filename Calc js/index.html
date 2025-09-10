@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>    
+    <input type="number" placeholder="0" id="scrupper">
+    <div>
+    <button onclick="ponerNumero(7)">7</button>
+    <button onclick="ponerNumero(8)">8</button>
+    <button onclick="ponerNumero(9)">9</button>
+    <button onclick="ponerNumero(4)">4</button>
+    <button onclick="ponerNumero(5)">5</button>
+    <button onclick="ponerNumero(6)">6</button>
+    <button onclick="ponerNumero(1)">1</button>
+    <button onclick="ponerNumero(2)">2</button>
+    <button onclick="ponerNumero(3)">3</button>
+    <button onclick="ponerNumero(0)">0</button>
+
+    
+    <button onclick="operatoria('suma')">+</button>
+    <button onclick="operatoria('resta')">-</button>    
+    <button onclick="operatoria('multiplicacion')">*</button>
+    <button onclick="operatoria('division')">/</button>
+    <button onclick="igual()" id="barba">=</button>
+    <button onclick="guardarNumero()">M+</button>
+    <button onclick="dejarNumero()">M</button>
+    <button onclick="borrarDigito()"><=</button>
+    </div>
+    
+    <script src="scripts.js"></script>
+</body>
+</html>
